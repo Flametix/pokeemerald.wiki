@@ -8,3 +8,4 @@
 * add New move effect (Cut?)
 * Random (but static) starter (possible?)
 * Probably use a modern battle engine at some point for general modern updates
+* Unlock national dex on new game
