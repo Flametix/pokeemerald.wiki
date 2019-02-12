@@ -9,3 +9,4 @@
 * Random (but static) starter (possible?)
 * Probably use a modern battle engine at some point for general modern QOL updates
 * Unlock national dex on new game
+* Up odds of things like pokemon holding items
