@@ -1,0 +1,8 @@
+* Full self randomizer options - toggles in Options menu?
+* Pressure remove more PP
+* Lock on infinite
+* edit stat calculations
+* make a visual edit
+* add New move effect (Cut?)
+* Random (but static) starter (possible?)
+* Probably use a modern battle engine at some point
