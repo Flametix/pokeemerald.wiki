@@ -10,3 +10,4 @@
 * Probably use a modern battle engine at some point for general modern QOL updates
 * Unlock national dex on new game
 * Up odds of things like pokemon holding items
+* Mod out the mew/deoxys disobedience check if it isn't part of the qol
