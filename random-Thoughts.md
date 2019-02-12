@@ -1,5 +1,6 @@
 * Full self randomizer options - toggles in Options menu?
 * * trainer options? ranges? 
+  * random MOVES
 * Pressure remove more PP
 * Lock on infinite
 * edit stat calculations
