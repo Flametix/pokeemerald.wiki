@@ -6,3 +6,6 @@
 * Evolutions are random
 * Abilities random, based on personality
 * Wild encounters random
+
+
+No modern stuff yet
